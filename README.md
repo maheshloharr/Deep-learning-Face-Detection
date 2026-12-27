@@ -13,7 +13,7 @@ The main implementation is in `CV_PR3.ipynb`.
 
 ## Project Links
 
-- **Project HTML:** [View Income_DL_Project.html](https://maheshloharr.github.io/Adult-Income-Classification/Income_DL_Project.html)
+- **Project HTML:** [View Income_DL_Project.html](CV_PR3.html)
   
 - **Project Explanation Video:** [Watch the project explanation video](https://drive.google.com/file/d/1b5dJF6ZtvRdNbtluMGCdzj_WjUVKyM7j/view?usp=drive_link)
 
