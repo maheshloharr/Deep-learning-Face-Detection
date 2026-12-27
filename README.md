@@ -11,6 +11,12 @@ This project contains a Jupyter notebook-based computer vision experiment that c
 
 The main implementation is in `CV_PR3.ipynb`.
 
+## Project Links
+
+- **Project HTML:** [View Income_DL_Project.html](https://maheshloharr.github.io/Adult-Income-Classification/Income_DL_Project.html)
+  
+- **Project Explanation Video:** [Watch the project explanation video](https://drive.google.com/file/d/1b5dJF6ZtvRdNbtluMGCdzj_WjUVKyM7j/view?usp=drive_link)
+
 ## Project structure
 
 ```text
@@ -174,3 +180,32 @@ Benchmark results vary with the hardware, camera, frame size, and software versi
 - Run the notebook from the project root so that relative paths such as `Dataset/` and `plots/` work correctly.
 - The notebook creates output images inside `plots/`.
 - The synthetic noise used in the preprocessing experiments may not represent real camera noise.
+
+## 🔗 Project Links
+
+### GitHub Repository
+
+https://github.com/maheshloharr/Risk-Alert-Classifier
+
+### 🚀 Live Streamlit App
+
+https://risk-alert-classifier-8ep2phwfc6ypiynlgaqjss.streamlit.app/
+
+## 👨‍💻 Author
+
+**Mahesh Lohar**
+
+Data Science | Machine Learning | Python | SQL | Data Analytics
+
+GitHub: https://github.com/maheshloharr
+
+## 📚 Purpose
+
+This project is created for learning, portfolio development, and demonstrating practical skills in Machine Learning, data preprocessing, classification, and application deployment.
+
+## ⭐ Feedback
+
+If you find this project useful, feel free to explore the repository, try the live application, and share your feedback.
+
+**From data preparation to deployment, the goal is to build practical Machine Learning solutions. 🚀**
+
