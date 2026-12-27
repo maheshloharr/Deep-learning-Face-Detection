@@ -13,9 +13,9 @@ The main implementation is in `CV_PR3.ipynb`.
 
 ## Project Links
 
-- **Project HTML:** [View Income_DL_Project.html](CV_PR3.html)
+- **Project HTML:** [View Income_DL_Project.html](https://maheshloharr.github.io/Deep-learning-Face-Detection/CV_PR3.html)
   
-- **Project Explanation Video:** [Watch the project explanation video](https://drive.google.com/file/d/1b5dJF6ZtvRdNbtluMGCdzj_WjUVKyM7j/view?usp=drive_link)
+- **Project Explanation Video:** [Watch the project explanation video]()
 
 ## Project structure
 
@@ -185,11 +185,8 @@ Benchmark results vary with the hardware, camera, frame size, and software versi
 
 ### GitHub Repository
 
-https://github.com/maheshloharr/Risk-Alert-Classifier
+https://github.com/maheshloharr/Deep-learning-Face-Detection
 
-### 🚀 Live Streamlit App
-
-https://risk-alert-classifier-8ep2phwfc6ypiynlgaqjss.streamlit.app/
 
 ## 👨‍💻 Author
 
