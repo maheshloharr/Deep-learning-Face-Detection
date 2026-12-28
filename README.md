@@ -15,7 +15,7 @@ The main implementation is in `CV_PR3.ipynb`.
 
 - **Project HTML:** [View Income_DL_Project.html](https://maheshloharr.github.io/Deep-learning-Face-Detection/CV_PR3.html)
   
-- **Project Explanation Video:** [Watch the project explanation video]()
+- **Project Explanation Video:** [Watch the project explanation video](https://drive.google.com/file/d/1LRcNOm96veOpDplqlszMQCk-JTN6mbRr/view?usp=drive_link)
 
 ## Project structure
 
